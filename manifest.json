@@ -1,11 +1,10 @@
 {
-  "name": "Jasmin A — Exam Score Analyzer",
-  "short_name": "ExamScore",
+  "name": "Jasmin A — ExamScore Analyzer",
+  "short_name": "ExamScore Analyzer",
   "start_url": "./",
-  "scope": "./",
   "display": "standalone",
-  "background_color": "#40145c",
-  "theme_color": "#40145c",
+  "background_color": "#4B176B",
+  "theme_color": "#4B176B",
   "icons": [
     {
       "src": "icon-192.png",
